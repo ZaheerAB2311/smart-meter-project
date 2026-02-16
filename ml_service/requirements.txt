@@ -1,0 +1,9 @@
+flask
+pymongo
+dnspython
+joblib
+pandas
+scikit-learn
+statsmodels
+certifi
+gunicorn
